@@ -1,0 +1,12 @@
+{"properties": [
+  {
+    "name": "microservice.resultados.url",
+    "type": "java.lang.String",
+    "description": "A description for 'microservice.resultados.url'"
+  },
+  {
+    "name": "backend.url",
+    "type": "java.lang.String",
+    "description": "A description for 'backend.url'"
+  }
+]}
